@@ -81,11 +81,4 @@ Nmap XML result → local inventory report
 Treat service banners as inventory data, not evidence that a host is vulnerable.
 Confirm results with the service owner and vendor security guidance.
 
-## Publishing safely
 
-The included `.gitignore` keeps local scan results, API-key files, Python cache,
-and virtual environments out of Git. Never commit real customer scan results,
-API keys, passwords, private certificates, or authorization documents.
-
-See [GITHUB_UPLOAD.md](GITHUB_UPLOAD.md) for the repository description and
-step-by-step upload commands.
